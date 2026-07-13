@@ -1,3 +1,7 @@
+# live demo
+
+https://faraz-rahimi.github.io/QR-code-card/
+
 # Frontend Mentor - QR code component
 
 ![Design preview for the QR code component coding challenge](./preview.jpg)
