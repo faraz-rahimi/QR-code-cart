@@ -1,0 +1,60 @@
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+.ranchers-regular {
+  font-family: "Ranchers", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --White: hsl(0, 0%, 100%);
+  --WhiteSlate-300: hsl(212, 45%, 89%);
+  --Slate-500: hsl(216, 15%, 48%);
+  --Slate-900: hsl(218, 44%, 22%);
+  --box-shadow: rgba(0, 0, 0, 0.05);
+}
+body {
+  background: var(--WhiteSlate-300);
+  font-size: 15px;
+  font-family: outfit;
+  font-weight: 400;
+}
+main,
+.card {
+  display: grid;
+  justify-items: center;
+  align-items: center;
+}
+.card {
+  width: 300px;
+  height: 450px;
+  margin-top: 100px;
+  text-align: center;
+  border: none;
+  border-radius: 15px;
+  background-color: var(--White);
+  box-shadow: 0 25px 25px var(--box-shadow);
+  padding: 16px;
+}
+.card img {
+  width: 270px;
+  border-radius: 10px;
+}
+.card h2 {
+  color: var(--Slate-900);
+  font-size: 22px;
+}
+.card p {
+  font-size: 1em;
+  min-height: 4em;
+  color: var(--Slate-500);
+}
